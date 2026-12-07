@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova AI - Smart Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <header class="chat-header">
+            <div class="brand">
+                <div class="logo">✦</div>
+                <div>
+                    <h1>Nova AI</h1>
+                    <p class="status">● Online</p>
+                </div>
+            </div>
+
+            <button id="clearChat">Clear Chat</button>
+        </header>
+
+        <main class="chat-box" id="chatBox">
+
+            <div class="welcome">
+                <div class="welcome-logo">✦</div>
+                <h2>Welcome to Nova AI</h2>
+                <p>Your smart digital assistant</p>
+            </div>
+
+            <div class="message bot">
+                Hello! I'm Nova AI. How can I help you today?
+            </div>
+
+        </main>
+
+        <div class="suggestions">
+            <button class="suggestion">Hello</button>
+            <button class="suggestion">What is AI?</button>
+            <button class="suggestion">Tell me a joke</button>
+        </div>
+
+        <form class="input-area" id="chatForm">
+
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="sendBtn">
+                ➤
+            </button>
+
+        </form>
+
+        <footer>
+            Nova AI • Rule-based Chatbot
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
