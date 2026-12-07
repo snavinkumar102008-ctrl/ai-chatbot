@@ -6,6 +6,9 @@ using HTML, CSS and JavaScript.
 
 It provides automated responses to common questions
 and basic programming-related topics.
+## Live Demo
+
+[Launch Nova AI Chatbot](https://snavinkumar102008-ctrl.github.io/ai-chatbot/)
 
 ## Features
 - Interactive chat interface
