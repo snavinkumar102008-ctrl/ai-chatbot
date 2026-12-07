@@ -35,7 +35,7 @@ ai-chatbot/
 
 ## Project Screenshot
 
-![Nova AI Chatbot](screenshot.png)
+![Nova AI Chatbot](screenshot1.png)
 
 ## Learning Outcomes
 - JavaScript DOM manipulation
